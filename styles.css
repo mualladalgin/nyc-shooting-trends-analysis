@@ -1,0 +1,9 @@
+body { color: #233344; line-height: 1.65; }
+.quarto-title-banner { background: #20394c !important; color: white; }
+.quarto-title-banner .title, .quarto-title-banner .subtitle { color: white !important; }
+h1, h2, h3 { letter-spacing: -0.02em; }
+main h1 { border-bottom: 1px solid #dce4e9; padding-bottom: .35em; margin-top: 2em; }
+figure { margin-block: 1.5rem; }
+figcaption { color: #536575; }
+.portfolio-nav { display: flex; flex-wrap: wrap; gap: .6rem 1rem; padding: 1rem; border: 1px solid #dce4e9; border-radius: 8px; margin: 1rem 0 2rem; }
+.portfolio-nav a { color: #245c76; }
